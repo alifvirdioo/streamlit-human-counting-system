@@ -1,0 +1,10 @@
+.vscode/
+object-detection-venv/
+__pycache__/
+temp_output/
+*.pt
+*.mp4
+*.avi
+*.mov
+*.csv
+.DS_Store
